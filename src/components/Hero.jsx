@@ -6,12 +6,12 @@ function Hero() {
         <section className="hero" id="home">
             <div className="hero-content">
                 <p className="hero-tag">
-                    HELLO, I'NIKHIL 👋
+                    HELLO, I'M NIKHIL 👋
                 </p>
 
                 <h1>
                     Building Digital
-                    <span> Experience.</span>
+                    <span> Experiences.</span>
                 </h1>
 
                 <p className="hero-description">
@@ -25,7 +25,7 @@ function Hero() {
                     </a>
 
                     <a href="#contact" className="secondary-btn">
-                        Lets Talk
+                        Let's Talk
                     </a>
                 </div>
             </div>
