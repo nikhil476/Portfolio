@@ -39,7 +39,7 @@
 
 .hero-buttons {
     display: flex;
-    gap: 16px;
+    gap: 18px;
 }
 
 .primary-btn,
@@ -50,7 +50,6 @@
     font-size: 14px;
     font-weight: 600;
     transition: 0.3s;
-    margin-right: 25px;
 }
 
 .primary-btn {

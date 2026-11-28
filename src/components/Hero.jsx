@@ -19,7 +19,7 @@ function Hero() {
                     clean, responsive and functional web applications.
                 </p>
 
-                <div className="hero-button">
+                <div className="hero-buttons">
                     <a href="#projects" className="primary-btn">
                         View My Work ↗
                     </a>
