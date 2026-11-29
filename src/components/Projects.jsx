@@ -16,7 +16,7 @@ function Projects() {
 
                 <div className="project-preview">
                     <img
-                        src="/screenshots/dashboard.png"
+                        src="/pubic/screenshots/dashboard.png"
                         alt="FinTrack Expense Tracker Dashboard"
                     />
                 </div>
@@ -61,7 +61,7 @@ function Projects() {
 
                     <div className="project-buttons">
                         <a
-                            href="fin-track-abc-f83d.vercel.app"
+                            href="fin-track-delta-ivory.vercel.app"
                             target="_blank"
                             rel="noreferrer"
                             className="project-live"
