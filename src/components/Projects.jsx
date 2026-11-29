@@ -61,7 +61,7 @@ function Projects() {
 
                     <div className="project-buttons">
                         <a
-                            href="/^https:\/\/fin-track-[a-z0-9]+-abc-f83d\.vercel\.app$/"
+                            href="https://fin-track-m079bn0wq-abc-f83d.vercel.app/login"
                             target="_blank"
                             rel="noreferrer"
                             className="project-live"
