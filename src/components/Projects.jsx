@@ -3,7 +3,6 @@ import "./Projects.css";
 function Projects() {
     return (
         <section className="projects" id="projects">
-
             <div className="projects-heading">
                 <p className="section-tag">MY RECENT WORK</p>
                 <h2>Featured <span>Projects.</span></h2>
@@ -12,71 +11,105 @@ function Projects() {
                 </p>
             </div>
 
-            <div className="project-card">
+            <div className="projects-list">
 
-                <div className="project-preview">
-                    <img
-                        src="/screenshots/dashboard.png"
-                        alt="FinTrack Expense Tracker Dashboard"
-                    />
+                {/* FinTrack */}
+                <div className="project-card">
+                    <div className="project-preview">
+                        <img
+                            src="/screenshots/dashboard.png"
+                            alt="FinTrack Dashboard"
+                        />
+                    </div>
+
+                    <div className="project-info">
+                        <span className="project-label">
+                            01 / FULL-STACK WEB APPLICATION
+                        </span>
+
+                        <h3>FinTrack – Expense Tracker</h3>
+
+                        <p>
+                            A full-stack expense tracker to manage daily
+                            expenses and monitor spending through analytics.
+                        </p>
+
+                        <div className="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                        </div>
+
+                        <div className="project-buttons">
+                            <a
+                                href="https://fin-track-abc-f83d.vercel.app"
+                                target="_blank"
+                                rel="noreferrer"
+                                className="project-live"
+                            >
+                                Live Demo ↗
+                            </a>
+
+                            <a
+                                href="https://github.com/nikhil476/FinTrack"
+                                target="_blank"
+                                rel="noreferrer"
+                                className="project-github"
+                            >
+                                GitHub ↗
+                            </a>
+                        </div>
+                    </div>
                 </div>
 
-                <div className="project-info">
-                    <span className="project-label">
-                        01 / FULL-STACK WEB APPLICATION
-                    </span>
-
-                    <h3>FinTrack – Expense Tracker</h3>
-
-                    <p>
-                        A full-stack expense tracking application designed
-                        to help users manage their daily expenses, monitor
-                        spending patterns and understand where their money
-                        goes through interactive analytics.
-                    </p>
-
-                    <div className="project-features">
-                        <span>✓ User Authentication</span>
-                        <span>✓ Expense Management</span>
-                        <span>✓ Interactive Analytics</span>
-                        <span>✓ Responsive Dashboard</span>
+                {/* Replyo */}
+                <div className="project-card">
+                    <div className="project-preview">
+                        <img
+                            src="/screenshots/Replyo.png"
+                            alt="Replyo AI Chatbot"
+                        />
                     </div>
 
-                    <div className="project-tech">
-                        <span>React</span>
-                        <span>Node.js</span>
-                        <span>Express</span>
-                        <span>PostgreSQL</span>
-                    </div>
+                    <div className="project-info">
+                        <span className="project-label">
+                            02 / AI-POWERED WEB APPLICATION
+                        </span>
 
-                    <div className="demo-credentials">
-                        <h4>Try the Live Demo</h4>
+                        <h3>Replyo – AI Customer Support</h3>
+
                         <p>
-                            <span>Email:</span> demo@fintrack.app
+                            An AI-powered chatbot that helps businesses
+                            automate customer support directly on their websites.
                         </p>
-                        <p>
-                            <span>Password:</span> FinTrackDemo123
-                        </p>
-                    </div>
 
-                    <div className="project-buttons">
-                        <a
-                            href="https://fin-track-abc-f83d.vercel.app"
-                            target="_blank"
-                            rel="noreferrer"
-                            className="project-live"
-                        >
-                            Live Demo ↗
-                        </a>
+                        <div className="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>Gemini API</span>
+                        </div>
 
-                        <a
-                            href="https://github.com/nikhil476/FinTrack"
-                            target="_blank"
-                            rel="noreferrer"
-                            className="project-github"
-                        >
-                            GitHub ↗
-                        </a>
+                        <div className="project-buttons">
+                            <a
+                                href="https://replyo-ai-chatbot.vercel.app/"
+                                target="_blank"
+                                rel="noreferrer"
+                                className="project-live"
+                            >
+                                Live Demo ↗
+                            </a>
+
+                            <a
+                                href="https://github.com/nikhil476/Replyo-AI-Chatbot"
+                                target="_blank"
+                                rel="noreferrer"
+                                className="project-github"
+                            >
+                                GitHub ↗
+                            </a>
+                        </div>
                     </div>
                 </div>
 
