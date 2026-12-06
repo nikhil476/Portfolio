@@ -835,9 +835,12 @@ textarea:focus-visible {
     top: calc(100% + 9px);
     left: 0;
     right: 0;
+    width: auto;
     display: none;
     flex-direction: column;
+    flex-wrap: nowrap;
     align-items: stretch;
+    justify-content: flex-start;
     gap: 0;
     padding: 8px;
     border: 1px solid var(--portfolio-border);
@@ -987,4 +990,11 @@ textarea:focus-visible {
 
 .skip-link:focus {
   transform: translateY(0);
+}
+
+.project-info .project-subtitle {
+  margin: 0 0 9px;
+  color: #d4e1d8;
+  font-size: 12px;
+  font-weight: 650;
 }
