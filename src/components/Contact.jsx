@@ -73,27 +73,27 @@ function Contact() {
                     </div>
                 </div>
 
-                <form className="contact-form" onSubmit={handleSubmit}>
-                    <input type="text" name="name" placeholder="Your Name" required />
+                <form className="contact-form" onSubmit={handleSubmit} aria-label="Send Nikhil a project enquiry">
+                    <input type="text" name="name" placeholder="Your Name" aria-label="Your name" autoComplete="name" required />
 
-                    <input type="email" name="email" placeholder="Your Email" required />
+                    <input type="email" name="email" placeholder="Your Email" aria-label="Your email address" autoComplete="email" required />
 
-                    <input type="text" name="subject" placeholder="Subject" required />
+                    <input type="text" name="subject" placeholder="Subject" aria-label="Message subject" required />
 
-                    <textarea name="message" placeholder="Tell me about your project..." rows="5" required />
+                    <textarea name="message" placeholder="Tell me about your project..." aria-label="Your message" rows="5" required />
 
                     <button type="submit" disabled={status === "sending"}>
                         {status === "sending" ? "Sending..." : "Send Message ↗"}
                     </button>
 
                     {status === "success" && (
-                        <p className="form-success">
+                        <p className="form-success" role="status">
                             Message sent successfully! I'll get back to you soon.
                         </p>
                     )}
 
                     {status === "error" && (
-                        <p className="form-error">
+                        <p className="form-error" role="alert">
                             Something went wrong. Please try again.
                         </p>
                     )}
