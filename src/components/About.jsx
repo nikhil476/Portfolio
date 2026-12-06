@@ -3,56 +3,54 @@ import "./About.css";
 function About() {
     return (
         <section className="about" id="about">
-
             <div className="about-heading">
-                <p className="section-tag">GET TO KNOW ME</p>
-                <h2>About <span>Me.</span></h2>
+                <p className="section-tag">A LITTLE ABOUT ME</p>
+                <h2>Developer with a <span>builder's mindset.</span></h2>
             </div>
 
             <div className="about-content">
-
                 <div className="about-text">
-                    <h3>Turning ideas into functional digital experiences.</h3>
+                    <h3>I enjoy taking an idea and making it work end to end.</h3>
 
                     <p>
-                        I'm a developer passionate about building web
-                        applications that are practical, intuitive and
-                        visually clean.
+                        I'm a full-stack web developer focused on the PERN
+                        stack. I work across the frontend, backend and database
+                        to build applications that are useful, responsive and
+                        straightforward to use.
                     </p>
 
                     <p>
-                        I work across the frontend and backend, using
-                        modern web technologies to create responsive
-                        interfaces, build APIs and work with databases.
+                        My approach is hands-on: understand the problem, build
+                        a practical solution, test the details and keep
+                        improving it. Projects like FinTrack and Replyo have
+                        helped me apply these skills to real product ideas.
                     </p>
 
                     <p>
-                        I enjoy solving problems, learning through
-                        building real projects, and continuously
-                        improving the way I develop.
+                        I'm always learning, improving my engineering
+                        fundamentals and looking for opportunities to
+                        contribute to meaningful web projects.
                     </p>
                 </div>
 
                 <div className="about-highlights">
-
                     <div className="highlight-card">
-                        <span>01</span>
-                        <h3>Frontend Development</h3>
-                        <p>Building responsive and intuitive user interfaces.</p>
+                        <span>01 / FRONTEND</span>
+                        <h3>Thoughtful user experiences</h3>
+                        <p>Responsive interfaces built with React, JavaScript and modern CSS.</p>
                     </div>
 
                     <div className="highlight-card">
-                        <span>02</span>
-                        <h3>Backend Development</h3>
-                        <p>Creating APIs, authentication systems and database solutions.</p>
+                        <span>02 / BACKEND</span>
+                        <h3>Reliable application logic</h3>
+                        <p>REST APIs, authentication flows and server-side application logic.</p>
                     </div>
 
                     <div className="highlight-card">
-                        <span>03</span>
-                        <h3>Problem Solving</h3>
-                        <p>Turning requirements into practical working solutions.</p>
+                        <span>03 / DATA</span>
+                        <h3>Structured data solutions</h3>
+                        <p>Relational database design and PostgreSQL queries.</p>
                     </div>
-
                 </div>
             </div>
         </section>
