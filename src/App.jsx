@@ -12,8 +12,9 @@ import "./portfolio-refresh.css";
 function App() {
     return (
         <div className="portfolio">
+            <a className="skip-link" href="#main-content">Skip to content</a>
             <Navbar />
-            <main>
+            <main id="main-content">
                 <Hero />
                 <About />
                 <Skills />
