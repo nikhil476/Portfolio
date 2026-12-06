@@ -10,7 +10,8 @@
     font-size: 25px;
     font-weight: 800;
     letter-spacing: 1px;
-    color: #39d98a;
+    color: white;
+    text-decoration: none;
 }
 
 .nav-logo span {
