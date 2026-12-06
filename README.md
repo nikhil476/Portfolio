@@ -1,4 +1,4 @@
-# Nikhil — Full-Stack Developer Portfolio
+# Nikhil Bhagat — Full-Stack Developer Portfolio
 
 A responsive personal portfolio built with React and Vite. It introduces my development focus, selected projects, technical skills and contact information.
 
